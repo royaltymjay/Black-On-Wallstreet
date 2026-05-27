@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Black on WallStreet | Stock Market News & Insights</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .hero-bg { background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://picsum.photos/id/1015/2000/1200'); background-size: cover; }
+  </style>
+</head>
+<body class="bg-black text-white">
+
+  <!-- Navbar -->
+  <nav class="bg-black border-b border-gray-800 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center space-x-3">
+        <div class="w-10 h-10 bg-yellow-500 rounded-full flex items-center justify-center text-black font-bold text-2xl">B</div>
+        <div>
+          <h1 class="text-2xl font-bold tracking-tight">Black on WallStreet</h1>
+          <p class="text-xs text-gray-400 -mt-1">Where Black Excellence Meets Finance</p>
+        </div>
+      </div>
+      <div class="hidden md:flex space-x-8 text-lg">
+        <a href="#" class="hover:text-yellow-400 transition">Home</a>
+        <a href="#" class="hover:text-yellow-400 transition">Blog</a>
+        <a href="#" class="hover:text-yellow-400 transition">Market News</a>
+        <a href="#" class="hover:text-yellow-400 transition">About</a>
+      </div>
+      <button class="bg-yellow-500 hover:bg-yellow-400 text-black px-6 py-2.5 rounded-full font-semibold transition">
+        Subscribe
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-bg h-screen flex items-center">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h1 class="text-6xl md:text-7xl font-bold leading-tight mb-6">
+        Black Excellence.<br>
+        <span class="text-yellow-400">On Wall Street.</span>
+      </h1>
+      <p class="text-2xl text-gray-300 mb-10 max-w-2xl mx-auto">
+        Stock market insights, investing strategies, and financial education for the culture.
+      </p>
+      <div class="flex gap-4 justify-center">
+        <a href="#" class="bg-white text-black px-8 py-4 rounded-full text-xl font-semibold hover:bg-yellow-400 transition">Read Latest Posts</a>
+        <a href="#" class="border border-white px-8 py-4 rounded-full text-xl font-semibold hover:bg-white/10 transition">Watch Market Update</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Posts -->
+  <section class="max-w-7xl mx-auto px-6 py-20">
+    <h2 class="text-4xl font-bold mb-12 text-center">Latest Insights</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Post 1 -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden group hover:scale-105 transition">
+        <img src="https://picsum.photos/id/201/600/400" class="w-full h-56 object-cover" alt="">
+        <div class="p-8">
+          <div class="text-yellow-400 text-sm mb-3">STOCK ANALYSIS • 2 DAYS AGO</div>
+          <h3 class="text-2xl font-semibold mb-4 line-clamp-2">Why Black Investors Are Winning in Tech Stocks Right Now</h3>
+          <p class="text-gray-400 mb-6">Breaking down the opportunities in AI, fintech, and emerging markets that matter to our community.</p>
+          <button class="text-yellow-400 font-medium group-hover:underline">Read Full Article →</button>
+        </div>
+      </div>
+
+      <!-- Add more posts here as you write them -->
+      <!-- Post 2 -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden group hover:scale-105 transition">
+        <img src="https://picsum.photos/id/237/600/400" class="w-full h-56 object-cover" alt="">
+        <div class="p-8">
+          <div class="text-yellow-400 text-sm mb-3">MARKET NEWS • 5 DAYS AGO</div>
+          <h3 class="text-2xl font-semibold mb-4 line-clamp-2">Fed Rate Decision: What It Means for Your Portfolio</h3>
+          <p class="text-gray-400 mb-6">Clear breakdown of the latest interest rate move and smart moves for retail investors.</p>
+          <button class="text-yellow-400 font-medium group-hover:underline">Read Full Article →</button>
+        </div>
+      </div>
+
+      <!-- Post 3 -->
+      <div class="bg-zinc-900 rounded-3xl overflow-hidden group hover:scale-105 transition">
+        <img src="https://picsum.photos/id/180/600/400" class="w-full h-56 object-cover" alt="">
+        <div class="p-8">
+          <div class="text-yellow-400 text-sm mb-3">EDUCATION • 1 WEEK AGO</div>
+          <h3 class="text-2xl font-semibold mb-4 line-clamp-2">How to Start Investing with Just $100</h3>
+          <p class="text-gray-400 mb-6">Step-by-step guide tailored for beginners from our community.</p>
+          <button class="text-yellow-400 font-medium group-hover:underline">Read Full Article →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="bg-zinc-950 py-20">
+    <div class="max-w-2xl mx-auto text-center px-6">
+      <h2 class="text-4xl font-bold mb-4">Stay Ahead of the Market</h2>
+      <p class="text-xl text-gray-400 mb-10">Weekly stock picks, market analysis, and Black Wall Street success stories delivered to your inbox.</p>
+      <div class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+        <input type="email" placeholder="your@email.com" class="bg-black border border-gray-700 rounded-full px-8 py-4 flex-1 focus:outline-none focus:border-yellow-400">
+        <button class="bg-yellow-500 text-black font-semibold px-10 py-4 rounded-full hover:bg-yellow-400 transition">Subscribe Free</button>
+      </div>
+      <p class="text-xs text-gray-500 mt-6">Zero spam. Unsubscribe anytime.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black border-t border-gray-800 py-16">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <p class="text-2xl font-bold mb-2">Black on WallStreet</p>
+      <p class="text-gray-400 mb-8">Empowering the next generation of Black investors and financial leaders.</p>
+      <p class="text-gray-500">© 2026 Black on WallStreet. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
